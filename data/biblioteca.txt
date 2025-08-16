@@ -1,0 +1,4 @@
+FISICO;El Quijote;Miguel de Cervantes;1605;Disponible
+DIGITAL;Clean Code;Robert C. Martin;2008;Disponible;PDF
+FISICO;Cien Años de Soledad;Gabriel García Márquez;1967;Prestado
+DIGITAL;Python Crash Course;Eric Matthes;2019;Disponible;ePub
